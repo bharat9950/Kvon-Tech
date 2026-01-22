@@ -1,6 +1,9 @@
-.body {
+/* Basic page styles */
+body {
     font-family: 'Noto Sans', sans-serif;
-    background-color: #100202;
+    background-color: #cec5c5;
+    color: #ffffff;
+    margin: 0;
 }
 
 .navbar {
@@ -8,6 +11,7 @@
     color: #ffffff;
     padding: 10px 30px;
     height: 60px;
+    position: relative;
     
 }
 
@@ -15,9 +19,6 @@ nav a {
     color: #b41212;
     text-decoration: none;
     margin: 0 15px;
-    padding: auto;
-    position: relative;
-    text-align: center;
 }
 
 nav a:hover {
@@ -28,7 +29,120 @@ nav a:hover {
     max-width: 1200px;
     margin: 0 auto;
     padding: 20px;
-    background-color: #f5f5f5;
 }
 
-.content
+/* Content card */
+.content {
+    background-color: rgb(187, 162, 139);
+    color: #1c1002;
+    border-radius: 10px;
+    padding: 24px;
+    box-sizing: border-box;
+    margin: 20px auto;
+}
+
+/* Navbar layout */
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 16px;
+    box-sizing: border-box;
+}
+
+.brand a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.nav-links a {
+    color: #b41212;
+    text-decoration: none;
+    margin-left: 18px;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    color: #ffffff;
+}
+
+@media (max-width: 700px) {
+    .nav-container {
+        flex-direction: column;
+        gap: 8px;
+        padding: 10px;
+    }
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+    .nav-links a {
+        margin-left: 0;
+    }
+}
+
+
+.cards-wrapper {
+    width: 100%;
+    padding: 20px 10px;
+    box-sizing: border-box;
+}
+
+
+.cards {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: nowrap;
+}
+.cards:hover {
+    color: rgb(167, 149, 128);
+}
+
+.card:hover {
+    color: #caa37a;
+}
+
+.card {
+    flex: 0 0 calc(25% - 20px);
+    min-width: 160px;
+    background-color: #526269;
+    color: #ffffff;
+    height: 140px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 8px rgba(102, 84, 84, 0.25);
+    padding: 12px;
+    box-sizing: border-box;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.card h3 {
+    margin: 0 0 6px 0;
+}
+
+@media (max-width: 800px) {
+    .cards {
+        flex-wrap: wrap;
+    }
+    .card {
+        flex: 0 0 calc(50% - 20px);
+    }
+}
+
+@media (max-width: 420px) {
+    .card {
+        flex: 0 0 100%;
+    }
+}
