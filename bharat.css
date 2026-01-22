@@ -1,4 +1,4 @@
-/* Basic page styles */
+
 body {
     font-family: 'Noto Sans', sans-serif;
     background-color: #cec5c5;
@@ -41,7 +41,7 @@ nav a:hover {
     margin: 20px auto;
 }
 
-/* Navbar layout */
+
 .nav-container {
     max-width: 1200px;
     margin: 0 auto;
@@ -126,6 +126,8 @@ nav a:hover {
     box-sizing: border-box;
     text-align: center;
     margin-top: 10px;
+    transition: transform 200ms ease, box-shadow 200ms ease, background-color 200ms ease;
+    cursor: pointer;
 }
 
 .card h3 {
@@ -145,4 +147,38 @@ nav a:hover {
     .card {
         flex: 0 0 100%;
     }
+}
+
+
+.card:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.35);
+    background-color: #6a7b83;
+}
+
+
+.cta {
+    background-color: #f2e8dc;
+    color: #1c1002;
+    padding: 36px 10px;
+    border-radius: 8px;
+    margin: 28px auto;
+    box-sizing: border-box;
+}
+.cta .btn {
+    display: inline-block;
+    margin-top: 12px;
+    background-color: #b41212;
+    color: #ffffff;
+    padding: 10px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+}
+.site-footer {
+    background-color: #3b3b3b;
+    color: #ffffff;
+    padding: 14px 10px;
+    text-align: center;
+    margin-top: 12px;
 }
